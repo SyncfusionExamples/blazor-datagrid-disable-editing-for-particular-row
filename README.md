@@ -30,14 +30,19 @@ This repository demonstrates how to selectively disable row editing in the Blazo
 
 **Visual Studio Code**:
 
-* Checkout this project to a location in your disk.
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the `DisableEditing.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-datagrid-disable-editing-for-particular-row
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
